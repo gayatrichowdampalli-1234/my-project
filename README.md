@@ -1,4 +1,4 @@
-(live-link)[https://watches.bytexl.live/]
+[live-link](https://watches.bytexl.live/)
      
      # TIMEZONE – Luxury Watch Website
 
